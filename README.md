@@ -2,6 +2,14 @@
 
 > Un Dockerfile de Python que aplica las buenas prácticas básicas: caché de capas, contexto limpio y ejecución sin privilegios.
 
+## El problema de negocio
+
+Una empresa con 20 equipos de desarrollo pasa una auditoría de seguridad: hay contenedores que corren como root, imágenes con archivos `.env` dentro y pipelines de CI que tardan 15 minutos porque reinstalan todas las dependencias en cada cambio. Cada equipo escribe sus Dockerfiles a su manera.
+
+**Lo que está en juego:** hallazgos de auditoría, riesgo de incidentes de seguridad, costo de minutos de CI y productividad de los desarrolladores.
+
+**La decisión de arquitectura:** **definir un estándar de Dockerfile para toda la organización**, en el que cada práctica responda a un atributo de calidad (seguridad, productividad, observabilidad), y usarlo como plantilla base para todos los equipos.
+
 ## ¿Qué hace?
 
 Una app Flask mínima que muestra **con qué usuario del sistema se está ejecutando el proceso**. Así puedes ver por ti mismo el efecto de correr un contenedor como `root` o como un usuario sin privilegios.
