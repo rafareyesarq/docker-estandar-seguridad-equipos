@@ -1,4 +1,4 @@
-# python-buenas-practicas
+# estandar-seguridad-equipos
 
 > Un Dockerfile de Python que aplica las buenas prácticas básicas: caché de capas, contexto limpio y ejecución sin privilegios.
 
@@ -7,7 +7,7 @@
 Una app Flask mínima que muestra **con qué usuario del sistema se está ejecutando el proceso**. Así puedes ver por ti mismo el efecto de correr un contenedor como `root` o como un usuario sin privilegios.
 
 ```
-python-buenas-practicas/
+estandar-seguridad-equipos/
 ├── .dockerignore
 ├── Dockerfile
 ├── app.py
